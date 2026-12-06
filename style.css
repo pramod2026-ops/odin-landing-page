@@ -358,6 +358,13 @@ img { display: block; max-width: 100%; }
   .process-layout { gap: 48px; }
   .contact-layout { gap: 40px; }
 }
+@media (max-width: 760px) {
+  .hero-inner { grid-template-columns: 1fr; }
+  .hero-text { max-width: 680px; }
+  .hero-image img { width: min(100%, 560px); }
+  .intro-grid, .process-layout, .contact-layout { grid-template-columns: 1fr; gap: 28px; }
+  .contact-form { width: 100%; max-width: 680px; }
+}
 @media (max-width: 640px) {
   .container { width: min(var(--content-width), calc(100% - 40px)); }
   .nav-bar { align-items: flex-start; gap: 18px; }
